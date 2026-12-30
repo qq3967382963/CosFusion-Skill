@@ -1,0 +1,4 @@
+interface:
+  display_name: "COS 场景重构系统"
+  short_description: "为实拍人像匹配 Blender 场景与灯光，分层渲染后在 Photoshop 融图"
+  default_prompt: "请用 $cosfusion 分析我的人片和参考图，规划相机、承托物、光向和可编辑分层，先给我一版构图方案。"
