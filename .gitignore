@@ -1,0 +1,37 @@
+# Local work and generated files
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+cf-demo*/
+*.blend*
+*.psd
+*.psb
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.tif
+*.tiff
+*.exr
+*.zip
+stack.json
+
+# Reviewed portrait comparisons and the script demo
+!/assets/robin/01-photo.jpg
+!/assets/robin/02-stage.jpg
+!/assets/robin/03-set.jpg
+!/assets/robin/04-portrait.jpg
+!/assets/robin/05-costume.jpg
+!/assets/robin/06-final.jpg
+!/assets/thunder/before.webp
+!/assets/thunder/after.webp
+!/assets/demo/visible.jpg
+!/assets/demo/hidden.jpg
+!/assets/moonlight/before.jpg
+!/assets/moonlight/after.jpg
+!/assets/moonlight/details-before.jpg
+!/assets/moonlight/details-after.jpg
